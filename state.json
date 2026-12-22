@@ -17,7 +17,7 @@
     "status": "unavailable",
     "price": "Preço não identificado",
     "evidence": "Amazon indicou indisponibilidade",
-    "unavailable_count": 69,
+    "unavailable_count": 70,
     "alerted_available": false
   },
   "B0992PXW6L": {
@@ -43,7 +43,7 @@
   },
   "B07W1BF6D5": {
     "status": "available",
-    "price": "R$1.531,25",
+    "price": "R$1.339,87",
     "evidence": "Oferta de compra encontrada",
     "unavailable_count": 0,
     "alerted_available": true
@@ -52,21 +52,21 @@
     "status": "unavailable",
     "price": "Preço não identificado",
     "evidence": "Amazon indicou indisponibilidade",
-    "unavailable_count": 483,
+    "unavailable_count": 484,
     "alerted_available": false
   },
   "B0BRNY49VK": {
     "status": "unavailable",
     "price": "Preço não identificado",
     "evidence": "Amazon indicou indisponibilidade",
-    "unavailable_count": 485,
+    "unavailable_count": 486,
     "alerted_available": false
   },
   "B0BRNVYSLY": {
     "status": "unavailable",
     "price": "Preço não identificado",
     "evidence": "Amazon indicou indisponibilidade",
-    "unavailable_count": 487,
+    "unavailable_count": 488,
     "alerted_available": false
   }
 }
